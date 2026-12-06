@@ -6,6 +6,16 @@
 
 ## Overview
 
+## Project Demo
+
+Watch the video demonstration of AI Health Advisor to explore
+its core features, user interface, and AI-powered health
+monitoring capabilities.
+
+[![AI Health Advisor Demo](https://img.youtube.com/vi/vIFJKAH0vK0/maxresdefault.jpg)](https://www.youtube.com/watch?v=vIFJKAH0vK0)
+
+[Watch the full demonstration on YouTube](https://www.youtube.com/watch?v=vIFJKAH0vK0)
+
 AI Health Advisor is a multi-component wellness application that brings together user profiles, nutrition planning, meal logging, sleep records, activity summaries, and visualization in a Streamlit interface. An optional computer-vision module uses a webcam and a TensorFlow image classifier to identify registered users during a sleep-monitoring session. The repository also includes a Node-RED workflow and Arduino firmware for a hardware-assisted automation prototype.
 
 **Project status:** Academic/prototype implementation. The repository has not been validated as a production deployment or a medical device.
